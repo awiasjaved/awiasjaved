@@ -1,6 +1,6 @@
 # Hi, I'm Muhammad Awais 👋
 
-**Full-Stack Developer & AI Engineer** at [Adaxiom Tech](https://github.com/Adaxiom-Tech), based in Lahore, Pakistan.
+**Full-Stack Developer & AI Engineer** at [Adaxiom Tech](https://adaxiomtech.com), based in Lahore, Pakistan.
 
 I build scalable web apps and AI-powered products.
 
