@@ -32,15 +32,34 @@ I build scalable web apps and AI-powered products.
 
 *Live websites I built myself.*
 
-### Travel & Pilgrimage
-- **[Harmain Travel](https://harmaintravelsltd.co.uk)**: Umrah and Hajj website for UK customers, with packages, city pages and quote requests. *Next.js*
-- **[Haram Safar](https://www.haramsafar.co.uk)**: Umrah and Hajj website with packages and enquiry options. *Next.js*
-- **[Skybound Travel](https://skyboundtravel.com.au)**: Tour agency website for the Australian market. *WordPress, Elementor*
-- **[Travels Tribe](https://travelstribe.com.au)**: Tour agency website for a Perth-based business. *WordPress, Elementor*
-
-### Charity & E-commerce
-- **[Al-Saeed Foundation](https://al-saeed-foundation.vercel.app)**: Bilingual English and Urdu website for an education charity, with a donation page. *Next.js*
-- **[Little Mumins](https://little-mumins.vercel.app)**: Online store for children's Islamic books, with categories and a cart. *Next.js*
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://harmaintravelsltd.co.uk"><img src="harmain.png" alt="Harmain Travel"></a>
+      <br><b>Harmain Travel</b><br>Umrah & Hajj website · Next.js
+    </td>
+    <td width="50%">
+      <a href="https://www.haramsafar.co.uk"><img src="haramsafar.png" alt="Haram Safar"></a>
+      <br><b>Haram Safar</b><br>Umrah & Hajj website · Next.js
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://al-saeed-foundation.vercel.app"><img src="alsaeed.png" alt="Al-Saeed Foundation"></a>
+      <br><b>Al-Saeed Foundation</b><br>Education charity website · Next.js
+    </td>
+    <td width="50%">
+      <a href="https://little-mumins.vercel.app"><img src="littlemumins.png" alt="Little Mumins"></a>
+      <br><b>Little Mumins</b><br>Children's Islamic bookstore · Next.js
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://skyboundtravel.com.au"><img src="skybound.png" alt="Skybound Travel"></a>
+      <br><b>Skybound Travel</b><br>Tour agency website · WordPress
+    </td>
+  </tr>
+</table>
 
 ## Let's Connect
 
