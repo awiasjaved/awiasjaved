@@ -1,17 +1,28 @@
-Hi, I'm Muhammad Awais 👋
+# Hi, I'm Muhammad Awais 👋
 
-Full-Stack Developer & AI Engineer at Adaxiom Tech, based in Lahore, Pakistan.
+**Full-Stack Developer & AI Engineer** at [Adaxiom Tech](https://github.com/Adaxiom-Tech), based in Lahore, Pakistan.
 
 I build scalable web apps and AI-powered products.
 
-Portfolio LinkedIn Email
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://awais-dev-kappa.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/muhammad-awais-mern)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammadawaisjaved388@gmail.com)
 
-Tech Stack
+## Tech Stack
 
-What I Do
-Full-stack web applications (MERN)
-AI-powered features and products
-Backend APIs and frontend interfaces
-Let's Connect
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
-Have a project or an opportunity? Email me.
+## What I Do
+
+- Full-stack web applications (MERN)
+- AI-powered features and products
+- Backend APIs and frontend interfaces
+
+## Let's Connect
+
+Have a project or an opportunity? [Email me](mailto:muhammadawaisjaved388@gmail.com).
