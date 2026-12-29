@@ -22,11 +22,6 @@ I build scalable web apps and AI-powered products.
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 
-## What I Do
-
-- Full-stack web applications (MERN)
-- AI-powered features and products
-- Backend APIs and frontend interfaces
 
 ## Featured Projects
 
