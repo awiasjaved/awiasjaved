@@ -63,3 +63,5 @@ I build scalable web apps and AI-powered products.
 ## Let's Connect
 
 Have a project or an opportunity? [Email me](mailto:muhammadawaisjaved388@gmail.com).
+
+> 🔒 Most of my work lives in 25+ private repositories.
