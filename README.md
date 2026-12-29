@@ -1,6 +1,7 @@
 # Hi, I'm Muhammad Awais 👋
 ![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=3B82F6&width=500&lines=Full-Stack+Developer;AI+Engineer;Next.js+%7C+NestJS+%7C+Python)
-**Full-Stack Developer & AI Engineer** at [Adaxiom Tech](https://adaxiomtech.com), based in Lahore, Punjab, Pakistan.
+
+at [Adaxiom Tech](https://adaxiomtech.com), based in Lahore, Punjab, Pakistan.
 
 I build scalable web apps and AI-powered products.
 
