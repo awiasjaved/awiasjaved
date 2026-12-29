@@ -20,12 +20,27 @@ I build scalable web apps and AI-powered products.
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 
 ## What I Do
 
 - Full-stack web applications (MERN)
 - AI-powered features and products
 - Backend APIs and frontend interfaces
+
+## Featured Projects
+
+*Live websites I built myself.*
+
+### Travel & Pilgrimage
+- **[Harmain Travel](https://harmaintravelsltd.co.uk)**: Umrah and Hajj website for UK customers, with packages, city pages and quote requests. *Next.js*
+- **[Haram Safar](https://www.haramsafar.co.uk)**: Umrah and Hajj website with packages and enquiry options. *Next.js*
+- **[Skybound Travel](https://skyboundtravel.com.au)**: Tour agency website for the Australian market. *WordPress, Elementor*
+- **[Travels Tribe](https://travelstribe.com.au)**: Tour agency website for a Perth-based business. *WordPress, Elementor*
+
+### Charity & E-commerce
+- **[Al-Saeed Foundation](https://al-saeed-foundation.vercel.app)**: Bilingual English and Urdu website for an education charity, with a donation page. *Next.js*
+- **[Little Mumins](https://little-mumins.vercel.app)**: Online store for children's Islamic books, with categories and a cart. *Next.js*
 
 ## Let's Connect
 
